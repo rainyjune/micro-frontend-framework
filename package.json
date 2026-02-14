@@ -1,0 +1,24 @@
+{
+  "name": "micro-frontend-framework",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/rainyjune/micro-frontend-framework.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/rainyjune/micro-frontend-framework/issues"
+  },
+  "homepage": "https://github.com/rainyjune/micro-frontend-framework#readme",
+  "devDependencies": {
+    "typescript": "^5.9.3"
+  }
+}
